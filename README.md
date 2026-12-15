@@ -6,9 +6,9 @@ This repository only holds the release downloads. There is no source code here; 
 
 ## Download (current test build)
 
-[Download SubScript 0.1.0-beta.3 for Windows](https://github.com/SensoredRooster/SubScript-Downloads/releases/download/v0.1.0-beta.3/SubScript-Setup-0.1.0-beta.3.exe)
+[Download SubScript 0.1.0-beta.4 for Windows](https://github.com/SensoredRooster/SubScript-Downloads/releases/download/v0.1.0-beta.4/SubScript-Setup-0.1.0-beta.4.exe)
 
-[Release notes](https://github.com/SensoredRooster/SubScript-Downloads/releases/tag/v0.1.0-beta.3)
+[Release notes](https://github.com/SensoredRooster/SubScript-Downloads/releases/tag/v0.1.0-beta.4)
 
 No GitHub account or invitation is needed. Each release also has a `.sha256` file if you want to check the download. The installer is code-signed by SensoredRooster.
 
@@ -21,7 +21,7 @@ No GitHub account or invitation is needed. Each release also has a `.sha256` fil
 
 SubScript test builds (the ones with `beta` in the name) don't go through the in-app update feed. When a new one is out, it is posted in the Discord #subscript channel and on this page; download it and install over the old one.
 
-Older test build: [0.1.0-beta.2](https://github.com/SensoredRooster/SubScript-Downloads/releases/tag/v0.1.0-beta.2).
+Older test builds: [0.1.0-beta.3](https://github.com/SensoredRooster/SubScript-Downloads/releases/tag/v0.1.0-beta.3), [0.1.0-beta.2](https://github.com/SensoredRooster/SubScript-Downloads/releases/tag/v0.1.0-beta.2).
 
 ## Report a bug
 
